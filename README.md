@@ -4,9 +4,10 @@ Mod terjemahan Bahasa Indonesia gratis untuk game **Banishers: Ghosts of New Ede
 
 ## Download
 
-**[Download Mod Terbaru](https://github.com/Ramadani-coding/banishers-sub-indo/releases/latest)**
+Kamu bisa mengunduh mod ini melalui salah satu tautan berikut:
 
-Unduh file `Banishers_Indo_P.pak` pada bagian **Assets**.
+* **[GitHub Releases](https://github.com/Ramadani-coding/banishers-sub-indo/releases/latest)** (langsung unduh `Banishers_Indo_P.pak` di bagian **Assets**)
+* **[Nexus Mods](https://www.nexusmods.com/banishersghostsofneweden/mods/41)** (unduh file `.zip` lalu ekstrak untuk mendapatkan `Banishers_Indo_P.pak`)
 
 ## Cakupan Terjemahan
 * **100% Dialog (`p01-vo`)** sebanyak 18.797 baris.
@@ -14,7 +15,7 @@ Unduh file `Banishers_Indo_P.pak` pada bagian **Assets**.
 * Nama karakter penting dan istilah khas tetap dipertahankan (Red, Antea, Seeker, Thickskin, dll).
 
 ## Cara Pasang
-1. Download file `Banishers_Indo_P.pak` dari halaman [Releases](https://github.com/Ramadani-coding/banishers-sub-indo/releases/latest).
+1. Download file `Banishers_Indo_P.pak` dari halaman [Releases](https://github.com/Ramadani-coding/banishers-sub-indo/releases/latest) atau ekstrak arsip dari [Nexus Mods](https://www.nexusmods.com/banishersghostsofneweden/mods/41).
 2. Buka folder instalasi game *Banishers: Ghosts of New Eden*, lalu masuk ke direktori `NWD\Content\Paks\`.
 3. Buat folder baru bernama `~mods` di dalam folder `Paks` jika belum ada.
 4. Salin file `Banishers_Indo_P.pak` ke dalam folder `~mods`.
@@ -26,7 +27,7 @@ Unduh file `Banishers_Indo_P.pak` pada bagian **Assets**.
 Cukup hapus file `Banishers_Indo_P.pak` dari folder `NWD\Content\Paks\~mods\`. Teks game akan langsung kembali ke bawaan.
 
 ## Lapor Typo atau Koreksi
-Kalau menemukan typo, teks terpotong, atau terjemahan yang terasa janggal saat bermain, silakan buat laporan di tab [Issues](https://github.com/Ramadani-coding/banishers-sub-indo/issues) disertai screenshot atau potongan teksnya biar gampang dilacak.
+Kalau menemukan typo, teks terpotong, atau terjemahan yang terasa janggal saat bermain, silakan buat laporan di tab [Issues](https://github.com/Ramadani-coding/banishers-sub-indo/issues) atau kolom komentar Nexus Mods disertai screenshot atau potongan teksnya biar gampang dilacak.
 
 ## Kredit & Disclaimer
 * Mod ini dibagikan gratis untuk komunitas dan **tidak untuk diperjualbelikan**.
